@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-container {
+    height: 150px;
+    width: 300px;
+    background-color: rgb(197, 197, 197);
+    margin: 20px 0;
+    border-radius: 4px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+}
+
+.main-container .container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px 0;
+    gap: 8px;
+}
+
+.main-container h5 {
+    text-transform: capitalize;
+}
+
+.main-container input {
+    border-radius: 2px;
+    border: none;
+}
+
+.main-container input:focus {
+    outline: none;
+}
+
+.main-container button {
+    border: none;
+    padding: 2px 15px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: 550;
+}
